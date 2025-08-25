@@ -1,0 +1,40 @@
+main{
+display: flex;
+
+}
+#filtros{
+    background-color: black;
+    width: 15%;
+    padding: 10px;
+}
+
+#filtros h3, label{
+    color: aliceblue;
+}
+
+#principalContainer{
+    width: 85%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+
+.row{
+    width: 100%;
+}
+
+.col{
+    display: flex;
+    justify-content: center;
+    width: 30%;
+}
+
+.card{
+    border: 2px aliceblue solid;
+    width: 80%;
+    height: fit-content;
+}
+
+.card-tittle{
+    color: aliceblue;
+}

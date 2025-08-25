@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <title>Consesionaria CW18</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">CW18</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">inicio</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Vehiculos
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="./pages/cerokilometros.html">0 KM</a></li>
+                                <li><a class="dropdown-item" href="./pages/usados.html">Usados</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/nosotros.html">Nosotros</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Ingrese lo que desea buscar..."
+                            aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <aside id="filtros">
+            <div id="marcas">
+                <h3>Marcas</h3>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                    <label class="form-check-label" for="checkDefault">
+                        Ford
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="checkChecked">
+                    <label class="form-check-label" for="checkChecked">
+                        Chevrolet
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="checkChecked">
+                    <label class="form-check-label" for="checkChecked">
+                        Renault
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="checkChecked">
+                    <label class="form-check-label" for="checkChecked">
+                        Volswagen
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="checkChecked">
+                    <label class="form-check-label" for="checkChecked">
+                        BYD
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="checkChecked">
+                    <label class="form-check-label" for="checkChecked">
+                        Fiat
+                    </label>
+                </div>
+            </div>
+            <div id="precios">
+                <h3>Precios</h3>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+                    <label class="form-check-label" for="radioDefault1">
+                        U$S 0 - U$S10000
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2">
+                    <label class="form-check-label" for="radioDefault2">
+                        U$S 10001 - U$S 25000
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2">
+                    <label class="form-check-label" for="radioDefault2">
+                        U$S 25001 - U$S 50000
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2">
+                    <label class="form-check-label" for="radioDefault2">
+                        U$S 50001 - 75000
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2">
+                    <label class="form-check-label" for="radioDefault2">
+                        U$S 75001 - 100000
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2">
+                    <label class="form-check-label" for="radioDefault2">
+                        + U$S 100000
+                    </label>
+                </div>
+            </div>
+            <div id="kilometros">
+                <label for="customRange2" class="form-label">
+                    <h3>Kilometros</h3>
+                </label>
+                <input type="range" class="form-range" min="0" max="150000" id="customRange2">
+            </div>
+            <div id="estado">
+                <h3>Estado</h3>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+                    <label class="form-check-label" for="radioDefault1">
+                        0 km
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2">
+                    <label class="form-check-label" for="radioDefault2">
+                        Usados
+                    </label>
+                </div>
+            </div>
+            <div id="color">
+                <h3>Color</h3>
+                <input type="color">
+            </div>
+        </aside>
+        <section id="principalContainer">
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+                <div class="col">
+                    <div class="card">
+                        <img src="https://www.autocerto.com/fotos/1923/3425519/1_055640.jpg" class="card-img-top"
+                            alt="Fiat Strada">
+                        <div class="card-body">
+                            <h5 class="card-title">Chevrolet Cruze</h5>
+                            <p>1.4 TURBO SPORT6 LT 16V FLEX 4P AUTOMÁTICO</p>
+                            <p>Km: 86.992 km</p>
+                            <p>Año: 2017</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://www.autocerto.com/fotos/1923/3358664/1_111255.jpg" class="card-img-top"
+                            alt="CHERY TIGGO 5x">
+                        <div class="card-body">
+                            <h3>CHERY TIGGO 5x</h3>
+                            <p>1.5 VVT TURBO iFLEX TXS DCT 2022</p>
+                            <p>Km: 53.494</p>
+                            <p>Año: 2021/2022</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://www.autocerto.com/fotos/1923/2982554/1_082341.jpg" class="card-img-top"
+                            alt="FIAT STRADA">
+                        <div class="card-body">
+                            <h5 class="card-title">FIAT STRADA</h5>
+                            <p>1.3 FIREFLY FLEX FREEDOM CD MANUAL 2021</p>
+                            <p>Km: 80.811</p>
+                            <p>Año: 2021</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://www.autocerto.com/fotos/1923/3351395/1_053645.jpg" class="card-img-top"
+                            alt="CHEVROLET S10">
+                        <div class="card-body">
+                            <h5 class="card-title">CHEVROLET S10</h5>
+                            <p>2.4 LT 4X2 CD 8V FLEX 4P MANUAL 2014</p>
+                            <p>Km: 129.939</p>
+                            <p>Año: 2014</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="https://www.autocerto.com/fotos/1923/2271553/1_051545.jpg" class="card-img-top" alt="VOLKSWAGEN VOYAGE">
+                        <div class="card-body">
+                            <h5 class="card-title">VOLKSWAGEN VOYAGE</h5>
+                            <p>1.0 12V MPI TOTALFLEX 4P MANUAL 2023</p>
+                            <p>Km: 43.755</p>
+                            <p>Año: 2022/2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <section id="footerLinks">
+            <div class="card" style="max-width: 18rem;">
+                <h4 class="card-header">Redes Sociales</h4>
+                <div class="card-body">
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                    <a href="https://www.tik-tok.com" target="_blank">Tik Tok</a>
+                    <a href="https://www.youtube.com" target="_blank">Youtube</a>
+                </div>
+            </div>
+            <div class="card" style="max-width: 18rem;">
+                <h4 class="card-header">Ubicacion</h4>
+                <div class="card-body">
+                    <p>Direccion: Av. Nestor Kirchner, Alfredo Guzman 4000.</p>
+                    <p>Telefono: 0381 438 2900.</p>
+                    <p>Correo electronico: concesionaria@consesionaria.com.</p>
+                </div>
+            </div>
+        </section>
+        <iframe id="iframeMapa"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560.1866528944975!2d-65.26105952473122!3d-26.834014976694238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94225c8c2a83238d%3A0xd20aec0be98acf36!2sLine%20Up%20-%20Toyota!5e0!3m2!1ses!2sar!4v1754954293079!5m2!1ses!2sar"
+            width="900" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
